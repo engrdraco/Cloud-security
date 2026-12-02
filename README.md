@@ -1,6 +1,6 @@
 # Multi-Cloud Security Labs: AWS, GCP, & Azure
 
-Welcome to my multi-cloud security and infrastructure repository. This project serves as a comprehensive, hands-on portfolio documenting my journey across the three major Cloud Service Providers (CSPs): **Amazon Web Services (AWS)**, **Google Cloud Platform (GCP)**, and **Microsoft Azure**. 
+Welcome to my multi-cloud security and infrastructure repository. These lab projects serves as a comprehensive, hands-on portfolio documenting my journey across the three major Cloud Service Providers (CSPs): **Amazon Web Services (AWS)**, **Google Cloud Platform (GCP)**, and **Microsoft Azure**. 
 
 Through rigorous, practical labs and automated deployments, I have developed a deep, practitioner-level understanding of how to architect, secure, and monitor cloud-native environments. Managing infrastructure across diverse cloud topologies has sharpened my ability to identify misconfigurations, implement least-privilege access, and defend modern enterprise workloads against emerging threats.
 
